@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas CLI](https://mongodb.com)**  
-
-  Official command-line interface built specifically for managing MongoDB Atlas cloud clusters, database users, network access, and local Atlas deployments from the terminal.
-
-
-
-- **[Supabase CLI](https://supabase.com)**  
-
-  Command-line tool for managing Supabase projects, running the full local Supabase stack via Docker, generating TypeScript types, and pushing database migrations.
-
-
-
-- **[PlanetScale CLI (`pscale`)](https://planetscale.com)**  
-
-  CLI for managing PlanetScale serverless MySQL databases, creating non-blocking schema deploy requests, branching databases, and opening secure local proxy tunnels.
-
-
-
-- **[Neon CLI (`neonctl`)](https://neon.tech)**  
-
-  Official command-line tool for managing Neon serverless Postgres projects, instant copy-on-write database branches, compute endpoints, and connection strings.
-
-
-
-- **[Cockroach CLI (`cockroach`)](https://cockroachlabs.com)**  
-
-  Built-in command-line client and cluster management tool for CockroachDB Cloud and self-hosted clusters, offering an interactive SQL shell, workload generators, and node diagnostics.
-
-
-
-- **[AWS CLI (RDS & DynamoDB)](https://amazon.com)**  
-
-  Unified command-line tool for provisioning, snapshotting, and managing Amazon RDS, Aurora, DynamoDB, ElastiCache, and DocumentDB resources across AWS regions.
-
-
-
-- **[Terraform CLI](https://terraform.io)**  
-
-  Infrastructure-as-code CLI for declaratively provisioning and managing cloud databases, roles, permissions, and network topologies across multi-cloud providers.
-
-
-
-- **[Pulumi CLI](https://pulumi.com)**  
-
-  Modern infrastructure-as-code CLI allowing engineers to provision and manage managed databases and schemas using general-purpose programming languages like TypeScript, Python, and Go.
-
-
-
-- **[Vercel CLI](https://vercel.com)**  
-
-  Command-line workflow tool for linking projects, pulling environment variables, and managing Vercel Postgres, KV (Redis), and Blob storage integrations.
-
-
-
-- **[Fly CLI (`flyctl`)](https://fly.io)**  
-
-  Command-line interface for deploying and managing Fly Postgres clusters, LiteFS distributed SQLite nodes, volume snapshots, and private WireGuard database tunnels.
+| Product | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS CLI (RDS & DynamoDB)](https://amazon.com)** | Unified command-line tool for provisioning, snapshotting, and managing Amazon RDS, Aurora, DynamoDB, ElastiCache, and DocumentDB resources across AWS regions. | RDS: ~$0.017/hr (~$12–$15/mo for `db.t3.micro`/`db.t4g.micro`). DynamoDB: $1.25/1M writes, $0.25/1M reads (On-Demand) or ~$0.47/mo per WCU. | RDS: 12-month free trial (750 hrs/mo `db.t3.micro`/`db.t4g.micro`, 20 GB SSD, 20 GB backup). DynamoDB: Always free 25 GB storage, 25 WCU, 25 RCU, 2.5M stream reads/mo. | ~$2.5T market cap (~$797.4B TTM revenue) |
+| **[MongoDB Atlas CLI](https://mongodb.com)** | Official command-line interface built specifically for managing MongoDB Atlas cloud clusters, database users, network access, and local Atlas deployments from the terminal. | Flex tier: $8–$30/mo (~$0.011/hr); Dedicated (M10+): starts at ~$0.08/hr (~$58/mo). | Free forever (M0): 512 MB storage, shared RAM/vCPU, no automated backups. | ~$20B–$21B market cap (~$2.93B TTM revenue) |
+| **[Supabase CLI](https://supabase.com)** | Command-line tool for managing Supabase projects, running the full local Supabase stack via Docker, generating TypeScript types, and pushing database migrations. | Pro plan: starts at $25/mo per organization (includes $10/mo compute credit). | Free forever: 2 active projects, 500 MB DB, 50,000 MAUs, 1 GB file storage, 5 GB egress; pauses after 1 week of inactivity. | $10.5B valuation |
+| **[Vercel CLI](https://vercel.com)** | Command-line workflow tool for linking projects, pulling environment variables, and managing Vercel Postgres, KV (Redis), and Blob storage integrations. | Pro plan: starts at $20/mo per developer seat (includes $20/mo usage credit). | Free forever (Hobby, non-commercial): 100 GB bandwidth/mo, 1M CDN requests/mo, 1M serverless invocations/mo, 4 hrs active CPU, 1 GB Blob storage. | $9.3B valuation (~$500M–$700M ARR) |
+| **[Terraform CLI](https://terraform.io)** | Infrastructure-as-code CLI for declaratively provisioning and managing cloud databases, roles, permissions, and network topologies across multi-cloud providers. | HCP Terraform Essentials: starts at $0.10 per managed resource/mo (Standard: $0.47/resource/mo). | Free forever: up to 500 managed resources, 1 concurrent run, remote state, VCS integration, private module registry. | $6.4B acquisition by IBM (~$600M–$650M TTM revenue) |
+| **[Cockroach CLI (`cockroach`)](https://cockroachlabs.com)** | Built-in command-line client and cluster management tool for CockroachDB Cloud and self-hosted clusters, offering an interactive SQL shell, workload generators, and node diagnostics. | Standard (Provisioned): starts at $0.18/hr for 2 vCPUs (~$0.092/vCPU-hr). | Free forever (Basic): 50M Request Units (RUs) and 10 GiB storage per month, scales to zero. | $5B valuation |
+| **[Neon CLI (`neonctl`)](https://neon.tech)** | Official command-line tool for managing Neon serverless Postgres projects, instant copy-on-write database branches, compute endpoints, and connection strings. | Launch plan: $0.106 per CU-hour compute, $0.35 per GB-month storage. | Free forever: 100 projects, 100 CU-hours/mo per project, 1 GB storage/project, 10 branches/project, 5 GB egress, 6-hr point-in-time restore. | ~$1B acquisition by Databricks (~$25M ARR) |
+| **[Pulumi CLI](https://pulumi.com)** | Modern infrastructure-as-code CLI allowing engineers to provision and manage managed databases and schemas using general-purpose programming languages like TypeScript, Python, and Go. | Essentials plan: starts at $40/mo (includes 40 credits, up to 500 managed resources). | Free forever (Individual): 1 user, unlimited projects/stacks/resources, 500 deployment/workflow minutes per month. | ~$390M+ valuation ($99M total funding) |
+| **[Fly CLI (`flyctl`)](https://fly.io)** | Command-line interface for deploying and managing Fly Postgres clusters, LiteFS distributed SQLite nodes, volume snapshots, and private WireGuard database tunnels. | Developer plan: $0/mo + usage (compute from ~$2.19/mo for 256MB shared CPU; storage $0.15/GB/mo). | $1 credit for 7 days without card; $5/mo usage allowance with card (up to 3 Machines, 1 Developer Postgres cluster). | ~$100M–$450M+ est. valuation (~$11M+ ARR) |
+| **[PlanetScale CLI (`pscale`)](https://planetscale.com)** | CLI for managing PlanetScale serverless MySQL databases, creating non-blocking schema deploy requests, branching databases, and opening secure local proxy tunnels. | Single-node Postgres (`PS-5`): starts at $5/mo; HA Postgres from $15/mo; Vitess/MySQL from $39/mo. | Free Hobby tier retired; no free forever plan or free trial (paid plans start at $5/mo). | Private ($105M total funding, ~$10M–$15M est. ARR) |
 
 
 
